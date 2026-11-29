@@ -1,22 +1,27 @@
-
-<!-- posters:start -->
-<p align="center">
-  <img src="docs/posters/windows.png" alt="OpenPano – Windows" width="460">
-</p>
-
-<p align="center"><a href="https://redzikowski.com/portfolio/openpano">redzikowski.com/portfolio/openpano</a></p>
-<!-- posters:end -->
-<p align="center"><img src="assets/icon256.png" width="128" alt="OpenPano"></p>
-
+<!-- header:start -->
 <h1 align="center">OpenPano</h1>
 
 <p align="center">
-Profesjonalne narzędzie do łączenia zdjęć w panoramy · Professional panorama stitcher<br>
-Projekt i wykonanie / Design and development: <a href="https://redzikowski.com"><b>redzikowski.com</b></a><br>
-<a href="https://github.com/BlackSingularities/OpenPano/releases/latest"><b>⬇ Pobierz / Download</b></a>
+  <a href="https://redzikowski.com/portfolio/openpano"><img src="docs/readme/icon.png" alt="OpenPano" width="128" height="128"></a>
 </p>
 
----
+<p align="center">
+  <strong>Profesjonalne łączenie zdjęć w panoramy, także z plików RAW, z wynikiem w liniowym DNG.</strong><br>
+  <em>Professional panorama stitching, RAW files included, with output to linear DNG.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openpano"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenPano?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-34A853">
+  <img alt="iPhone & iPad" src="https://img.shields.io/badge/iPhone%20%26%20iPad-iOS%2015%2B-555555">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Panorama złożona z pięciu zdjęć, jakość dopasowania 100/100" width="860">
+</p>
+<!-- header:end -->
 
 ## 🇵🇱 Po polsku
 
@@ -107,3 +112,13 @@ GPL-3.0-or-later.
 ---
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/windows.png" alt="OpenPano – Windows" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openpano">redzikowski.com/portfolio/openpano</a></p>
+<!-- posters:end -->
