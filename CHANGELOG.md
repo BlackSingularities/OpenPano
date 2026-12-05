@@ -1,3 +1,7 @@
+## 2.6.2
+
+- Obok „Postaw kawę” jest teraz także link PayPal do wsparcia rozwoju.
+
 ## 2.6.1
 
 - Android: dodawanie zdjęć z galerii znów działa – wcześniej każde zdjęcie kończyło się błędem „expected raw body”.
